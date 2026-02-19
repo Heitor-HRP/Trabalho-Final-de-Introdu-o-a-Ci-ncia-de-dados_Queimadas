@@ -1,0 +1,1 @@
+# Trabalho-Final-de-Introdu-o-a-Ci-ncia-de-dados_Queimadas
